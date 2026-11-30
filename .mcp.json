@@ -1,0 +1,9 @@
+{  
+  "servers": {  
+    "rust-anything": {  
+      "type": "stdio",  
+      "command": "rust-anything",  
+      "args": ["mcp"]  
+    }  
+  }  
+}
