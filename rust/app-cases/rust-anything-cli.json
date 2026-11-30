@@ -1,0 +1,16 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "wigolo",
+  "run": [
+    "node",
+    "dist/index.js"
+  ],
+  "timeout_secs": 30,
+  "effects": {
+    "db_reset": "node rust/app-cases/reset-data.mjs"
+  },
+  "recorded": [
+    "example-001-help",
+    "stdio-initialize-tools-list"
+  ]
+}

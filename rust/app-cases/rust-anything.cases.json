@@ -1,0 +1,16 @@
+{
+  "schema": "rust-anything-cases/1",
+  "original": {
+    "runtime": "node v22.15.0"
+  },
+  "cases": {
+    "example-001-help": {
+      "digest": "30de0f7218591ade3ed42b170fd988ade950777ccefbfbfe9f1212c6fbce7a56",
+      "wild": []
+    },
+    "stdio-initialize-tools-list": {
+      "digest": "bc9323750fa470e2ced2dc7d2bf5c6a140af8ad22e47f7a7812cb7b15e6b20db",
+      "wild": []
+    }
+  }
+}

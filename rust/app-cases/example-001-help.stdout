@@ -1,0 +1,48 @@
+wigolo — local-first web intelligence MCP server
+
+Usage:
+  wigolo                  Start MCP server on stdio (default)
+  wigolo <command>        Run a subcommand
+  wigolo <tool> <args>    Run a tool once (headless). See Tools below.
+
+Subcommands:
+  init [--wizard] [--json] Set up wigolo headlessly; wires agents. Components
+                          download on first use (--warmup pre-caches)
+  doctor [--fix] [--json] Diagnose installation; --fix repairs known failures
+  config                  Manage settings (TUI or --set K=V headless)
+  setup mcp               Wire wigolo into MCP clients
+  skills <add|list|remove> [packs] [--global] [--agent id,...] [--dry-run] [--json]
+                          Install/manage wigolo skill packs for coding agents
+  shell                   Interactive REPL (scriptable; --json → NDJSON)
+  serve [--port N]        Start HTTP daemon (protocol stream; no --json)
+  health [--json]         Health check (exit code = status)
+  verify [--json]         End-to-end capability smoke check
+  auth [--json]           Manage site auth
+  plugin [--json]         Manage plugins
+  tune [--json]           Inspect/reset per-domain self-tuning (routing, backoff)
+  dashboard               Open the settings dashboard (alias of config)
+  uninstall [--yes] [--json] Remove wigolo install
+  status [--json]         Show running daemon status
+  backfill [--json]       Backfill embeddings for cached pages without them
+
+Tools (one-shot; add --json for machine-readable output, --help for flags):
+  search <query>          Search the web
+  fetch <url>             Fetch a page as markdown
+  crawl <url>             Crawl a site into the cache
+  extract <url>           Extract structured data from a page
+  cache <subcommand>      Query the local knowledge cache
+  find-similar <target>   Find related pages (alias: find_similar)
+  research <question>     Multi-step research brief
+  agent <prompt>          Autonomous data gathering
+  diff <url>              Diff a page against its cached copy
+  watch <subcommand>      Manage change-watch jobs
+
+Advanced:
+  warmup [--all|--browser|--reranker|--embeddings]
+                          Pre-download components ('warmup --help' for all)
+
+Options:
+  -h, --help              Print this help
+  -V, --version           Print version
+
+Docs: https://github.com/KnockOutEZ/wigolo

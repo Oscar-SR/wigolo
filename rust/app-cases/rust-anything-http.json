@@ -1,0 +1,25 @@
+{
+  "schema": "rust-anything/app-cases@1",
+  "name": "wigolo",
+  "run": [
+    "node",
+    "dist/index.js",
+    "serve",
+    "--port",
+    "{port}",
+    "--host",
+    "127.0.0.1"
+  ],
+  "timeout_secs": 30,
+  "http": {
+    "ready_secs": 60,
+    "ready_request": "GET /health"
+  },
+  "effects": {
+    "db_reset": "node rust/app-cases/reset-data.mjs"
+  },
+  "recorded": [
+    "example-001-get-health",
+    "example-002-get-openapi-json"
+  ]
+}
